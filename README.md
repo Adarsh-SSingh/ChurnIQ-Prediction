@@ -98,7 +98,7 @@ Five models were trained on the same split and evaluated on the held-out test se
 | Random Forest (balanced) | 0.783 | 0.619 | 0.473 | 0.536 | 0.823 |
 | SVM, RBF (balanced) | 0.744 | 0.512 | 0.773 | 0.616 | 0.821 |
 
-**Why Logistic Regression?** It had the best accuracy and the best churn F1 among the top-AUC models, and its ROC-AUC was within 0.001 of Gradient Boosting. It is also fast, well calibrated for probabilities, and easy to explain.
+**Why Logistic Regression?** It had the best accuracy and the best churn F1 among the top-AUC models, and its ROC-AUC was within 0.001 of Gradient Boosting. It is also fast, outputs a probability directly, and is easy to explain.
 
 ### Final model performance (test set, threshold 0.5)
 
@@ -215,7 +215,7 @@ The app opens at `http://localhost:8501`.
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/adarsh-singh-6891a6254/"><img src="https://img.shields.io/badge/LinkedIn-Adarsh_Singh-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://www.linkedin.com/in/adarsh--ssingh/"><img src="https://img.shields.io/badge/LinkedIn-Adarsh_Singh-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="https://github.com/Adarsh-SSingh"><img src="https://img.shields.io/badge/GitHub-Adarsh--SSingh-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 <a href="mailto:adarshsingh748263@gmail.com"><img src="https://img.shields.io/badge/Email-Say_Hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
@@ -223,6 +223,6 @@ The app opens at `http://localhost:8501`.
 
 If this project helped you, consider giving it a ⭐
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00c9a7,50:1d4e89,100:0f0c29&height=90&section=footer&text=Thanks%20for%20visiting&fontSize=24&fontColor=ffffff&animation=fadeIn&fontAlignY=65" width="100%" alt="Footer" />
+<img src="assets/footer.svg" width="100%" alt="Thanks for visiting" />
 
 </div>
